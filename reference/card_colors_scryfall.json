@@ -547,6 +547,10 @@
   {
    "Name": "Vulcan",
    "Color": "WU"
+  },
+  {
+   "Name": "Artificial Anomaly",
+   "Color": "WUBRG"
   }
  ],
  "NonLands": [
@@ -7545,6 +7549,14 @@
   {
    "Name": "Intervention Pact",
    "Color": "W"
+  },
+  {
+   "Name": "Double Cleave",
+   "Color": "WR"
+  },
+  {
+   "Name": "Rules of Acquisition",
+   "Color": "U"
   }
  ],
  "Colorless": [
@@ -8224,7 +8236,8 @@
   "Zora, Spider Fancier",
   "Bayo, Irritable Instructor",
   "Brako, Heartless Hunter",
-  "Exclusive Nightclub"
+  "Exclusive Nightclub",
+  "Selesnya Archivist"
  ],
- "updated_at": "2026-11-29T15:10:47Z"
+ "updated_at": "2026-12-06T10:35:19Z"
 }
