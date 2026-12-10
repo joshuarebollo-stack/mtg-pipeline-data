@@ -7557,6 +7557,10 @@
   {
    "Name": "Rules of Acquisition",
    "Color": "U"
+  },
+  {
+   "Name": "Murderous Redcap",
+   "Color": "BR"
   }
  ],
  "Colorless": [
@@ -8239,5 +8243,5 @@
   "Exclusive Nightclub",
   "Selesnya Archivist"
  ],
- "updated_at": "2026-12-09T20:14:57Z"
+ "updated_at": "2026-12-10T22:12:10Z"
 }
