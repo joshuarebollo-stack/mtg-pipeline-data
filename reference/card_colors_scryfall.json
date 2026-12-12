@@ -7561,6 +7561,14 @@
   {
    "Name": "Murderous Redcap",
    "Color": "BR"
+  },
+  {
+   "Name": "Kirk, Commanding Officer",
+   "Color": "WR"
+  },
+  {
+   "Name": "The Needs of the Many",
+   "Color": "W"
   }
  ],
  "Colorless": [
@@ -8243,5 +8251,5 @@
   "Exclusive Nightclub",
   "Selesnya Archivist"
  ],
- "updated_at": "2026-12-11T23:06:10Z"
+ "updated_at": "2026-12-12T21:54:59Z"
 }
