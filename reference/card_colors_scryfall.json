@@ -8209,7 +8209,9 @@
   "Buried Ruin",
   "Locket of Yesterdays",
   "Detection Tower",
-  "Heirloom Epic"
+  "Heirloom Epic",
+  "Serrated Arrows",
+  "Sigil of Distinction"
  ],
  "NotFound": [
   "Ademi of the Silkchutes",
@@ -8251,5 +8253,5 @@
   "Exclusive Nightclub",
   "Selesnya Archivist"
  ],
- "updated_at": "2026-12-12T21:54:59Z"
+ "updated_at": "2026-12-13T21:14:44Z"
 }
