@@ -7569,6 +7569,14 @@
   {
    "Name": "The Needs of the Many",
    "Color": "W"
+  },
+  {
+   "Name": "Pact of the Titan",
+   "Color": "R"
+  },
+  {
+   "Name": "Seven of Nine, Unassimilated",
+   "Color": "U"
   }
  ],
  "Colorless": [
@@ -8214,7 +8222,9 @@
   "Sigil of Distinction",
   "Breaker of Creation",
   "Sparkhunter Masticore",
-  "Sol Talisman"
+  "Sol Talisman",
+  "Combat Thresher",
+  "Leather Armor"
  ],
  "NotFound": [
   "Ademi of the Silkchutes",
@@ -8256,5 +8266,5 @@
   "Exclusive Nightclub",
   "Selesnya Archivist"
  ],
- "updated_at": "2026-12-19T11:42:37Z"
+ "updated_at": "2026-12-20T12:47:36Z"
 }
