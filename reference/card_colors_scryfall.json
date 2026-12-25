@@ -7585,6 +7585,10 @@
   {
    "Name": "Dr. Joseph M'Benga",
    "Color": "G"
+  },
+  {
+   "Name": "Whisper Agent",
+   "Color": "UB"
   }
  ],
  "Colorless": [
@@ -8275,5 +8279,5 @@
   "Exclusive Nightclub",
   "Selesnya Archivist"
  ],
- "updated_at": "2026-12-24T11:06:31Z"
+ "updated_at": "2026-12-25T11:23:14Z"
 }
